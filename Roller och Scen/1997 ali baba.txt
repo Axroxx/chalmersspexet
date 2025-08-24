@@ -1,0 +1,88 @@
+SCEN 1
+Utanför grottan i skogen
+
+SCEN 2
+På torget
+
+SCEN 3
+Hemma hos Ali Baba
+
+PAUS
+
+SCEN 4
+I öknen
+
+SCEN 5
+I Kalifens palats
+
+Namn: Ali Baba
+Ålder: 48 år
+Familj: Som liten: Ja
+Röker: Iblend
+Så'n är jag: Jag har alltid vetat...
+Senast lästa bok: "Där hittar du veden" av T Immerman
+Valspråk: En sak är saker. Jag är osäker
+Är lite lik: Loffe i "Repmånad"
+
+Namn: Morgiana
+Ålder: 24 år
+Familj: Oh ja, gärna
+Röker: Nej, fy! Tjära och koldioxid
+Så'n är jag: Älskvärd och värd att älska
+Senast lästa bok: "Så träffar du rätt man" av Ragnar Skanåker
+Valspråk: Ge naturen vad den tål, inte mer.
+Är lite lik: Katarina Taikon
+
+Namn: Clas
+Ålder: 35 år
+Familj: Om man får rabatt så!
+Röker: Älgkorv
+Så'n är jag: Glad och go som en helig ko.
+Senast lästa bok: Allt om hinduismen.
+Valspråk: Bättre rådlös än brödlös, men helst ingetdera.
+Är lite lik: Gunde på forte
+
+Namn: Djang
+Ålder: 1000 år minst
+Familj: Jag är inte riktigt mogen för det än.
+Röker: Har provat det mesta.
+Så'n är jag: Trollig och stollig
+Senast lästa bok: "Den oändliga historien"
+Valspråk: Ta i träd!
+Är lite lik: Dee Snyder i "Twisted Sisters"
+
+Namn: Yassir
+Ålder: 40 år
+Familj: Aldrig
+Röker: Camel. Utan filter.
+Så'n är jag: Lite lätt bullrig
+Senast lästa bok: "Amatörspeleologi" av La Scoux
+Valspråk: Gräv inte en grop åt andra när någon annan kan göra det
+Är lite lik: Göran Persson utan glasögon
+
+Namn: Sesam
+Ålder: 4 år mentalt, 24 annars
+Familj: Yassir
+Röker: Böckling
+Så'n är jag: Blåst, men det kanske beror på att jag bor på vinden.
+Senast lästa bok: "Så funkar det" av Joe Kaufman
+Valspråk: Va, kan dom tala?
+Är lite lik: Jan Teigen
+
+Namn: Detma
+Ålder: 40 år
+Familj: Maken Kassim. Tyvärr!
+Röker: Havanna
+Så'n är jag: Det sägs att jag är ego, men jag tänker ju bara på mig själv.
+Senast lästa bok: "Löjligt rik och lycklig" av Jackie Collins
+Valspråk: Det viktigaste är inte att delta, utan att segra.
+Är lite lik: Margareta Krook
+
+Namn: Hussein
+Ålder: 50 år
+Familj: Allah förbjude, ja så är det.
+Röker: I smyg...
+Så'n är jag: Oumbärlig
+Senast lästa bok: Koranen, pocketversionen
+Valspråk: Jag styr och ställer till!
+Är lite lik: En sparris

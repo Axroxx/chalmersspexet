@@ -1,0 +1,21 @@
+AKT I:	På radistationen
+AKT II:	I Furstens palats
+AKT III:	I Elefantgrottan (motståndsrörelsens högkvarter)
+PAUS
+AKT IV:	På marknaden
+AKT V:	I Elefantgrottan (igen)
+
+PERSONER
+Fursten	Indisk furste
+Teofil Lipton	Brittisk ambassadör
+Katherine Lipton	Ambassadörska
+Ahsanullah Khann	Professor, motståndsrörelsens ledare
+Ahmadullah Shan	F.d. sepoysoldat och far
+Fatima	Ahmadullahs dotter
+Swami Dayananda	Andlig ledare
+Maizuddin	Polischef i Dehli
+Radioman	Radioman
+Radioman	Radioman
+Victoria	Drottning
+
+
